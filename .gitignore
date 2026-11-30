@@ -1,0 +1,23 @@
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local database
+*.db
+*.db-*
+
+# Dataset and cached posters
+data/anime.csv
+data/posters/
+
+# Private configuration
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
